@@ -1,0 +1,6 @@
+{
+  "name": "Whisker Wreck",
+  "description": "A chaotic 3D physics sandbox where you play as a mischievous housecat leaping across furniture, knocking over glassware, spilling drinks, and wrecking household objects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
